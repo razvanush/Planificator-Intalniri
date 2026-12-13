@@ -1,0 +1,44 @@
+@startuml
+left to right direction
+
+actor "Utilizator" as U
+actor "Administrator" as A
+
+rectangle "Planificator întâlniri" {
+    usecase "Autentificare" as UC1
+    usecase "Programare întâlnire" as UC2
+    usecase "Modificare întâlnire" as UC3
+    usecase "Anulare întâlnire" as UC4
+    usecase "Vizualizare calendar" as UC5
+    usecase "Vizualizare notificări" as UC6
+    usecase "Setare memento" as UC7
+    usecase "Verificare disponibilitate" as UC8
+    usecase "Selectare participanți" as UC9
+    usecase "Trimitere notificări" as UC10
+    usecase "Gestionare utilizatori" as UC11
+    usecase "Gestionare întâlniri" as UC12
+    usecase "Generare rapoarte" as UC13
+    usecase "Configurare sistem" as UC14
+}
+
+U -- UC1
+U -- UC2
+U -- UC3
+U -- UC4
+U -- UC5
+U -- UC6
+U -- UC7
+
+A -- UC1
+A -- UC11
+A -- UC12
+A -- UC13
+A -- UC14
+
+UC2 ..> UC8 : <<include>>
+UC2 ..> UC9 : <<include>>
+UC2 ..> UC10 : <<include>>
+UC3 ..> UC10 : <<include>>
+UC4 ..> UC10 : <<include>>
+UC7 ..> UC2 : <<extend>>
+@enduml

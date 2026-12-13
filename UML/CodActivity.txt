@@ -1,0 +1,49 @@
+@startuml
+
+title Programare întâlnire
+
+start
+
+:Autentificare utilizator;
+:Accesare panou principal;
+:Selectare "Adaugă întâlnire";
+
+repeat
+    :Introducere titlu și descriere;
+    :Selectare dată și oră;
+    :Stabilire durată;
+    :Introducere locație;
+    :Selectare participanți;
+    :Verificare date introduse;
+
+    if (Datele sunt valide?) then (Da)
+        :Verificare disponibilitate;
+
+        if (Intervalul este disponibil?) then (Da)
+            :Date confirmate;
+        else (Nu)
+            :Afișare conflict de programare;
+        endif
+
+    else (Nu)
+        :Afișare mesaj de eroare;
+    endif
+
+repeat while (Date invalide sau interval ocupat?) is (Da)
+-> Nu;
+
+if (Dorește un memento?) then (Da)
+    :Selectare timp de notificare;
+    :Configurare memento;
+else (Nu)
+endif
+
+:Confirmare întâlnire;
+:Salvare în baza de date;
+:Actualizare calendar;
+:Trimitere notificări participanților;
+:Afișare mesaj de succes;
+
+stop
+
+@enduml
