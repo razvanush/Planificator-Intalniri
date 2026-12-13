@@ -1,332 +1,131 @@
-\# 📅 Planificator întâlniri
+# Planificator întâlniri
 
+**Proiect academic — Planificarea creării aplicației**
 
+![Status](https://img.shields.io/badge/Stadiu-Prototip-2563EB)
+![Figma](https://img.shields.io/badge/Design-Figma-F24E1E)
+![UML](https://img.shields.io/badge/Modelare-PlantUML-475569)
 
-\## 📖 Descrierea proiectului
+## Descrierea proiectului
 
+Planificator întâlniri este un concept de aplicație destinat organizării întâlnirilor, gestionării participanților și optimizării timpului prin intermediul unui calendar și al notificărilor automate.
 
+## Scop și obiective
 
-Planificator întâlniri este o aplicație destinată organizării, programării și gestionării eficiente a întâlnirilor. Aceasta permite utilizatorilor să stabilească întâlniri, să gestioneze participanții, să consulte calendarul și să primească notificări automate.
+- Simplificarea programării întâlnirilor.
+- Prevenirea conflictelor de programare.
+- Gestionarea participanților și a mementourilor.
+- Asigurarea unei interfețe intuitive.
 
+## Utilizatori țintă
 
+Elevi, studenți, profesori, angajați, manageri și echipe de lucru.
 
-Proiectul a fost elaborat în cadrul studiului individual la tema „Planificarea creării aplicației”.
+## Funcționalități
 
+| Utilizator | Administrator |
+| --- | --- |
+| Programarea întâlnirilor | Gestionarea utilizatorilor |
+| Modificarea și anularea întâlnirilor | Gestionarea întâlnirilor |
+| Consultarea calendarului | Generarea rapoartelor |
+| Configurarea notificărilor | Configurarea sistemului |
 
+## Modulele aplicației
 
-\## 🎯 Scopul și obiectivele aplicației
+| Modul | Responsabilitate |
+| --- | --- |
+| Autentificare | Gestionarea accesului |
+| Întâlniri | Programare, modificare și anulare |
+| Calendar | Vizualizarea programului |
+| Participanți | Gestionarea invitaților |
+| Notificări | Alerte și mementouri |
+| Administrare | Gestionarea sistemului |
 
+## Documentație SRS
 
+### Cerințe funcționale
 
-\- Simplificarea procesului de programare a întâlnirilor.
+- Programarea și modificarea întâlnirilor.
+- Verificarea disponibilității intervalelor orare.
+- Selectarea participanților și trimiterea notificărilor.
+- Gestionarea conturilor de către administrator.
 
-\- Organizarea eficientă a timpului.
+### Cerințe nefuncționale
 
-\- Prevenirea conflictelor de programare.
+- Securitatea datelor personale.
+- Compatibilitate multiplatformă.
+- Performanță și fiabilitate.
+- Interfață accesibilă și intuitivă.
 
-\- Gestionarea participanților.
+[Accesează documentația SRS](./SRS)
 
-\- Notificarea utilizatorilor înaintea întâlnirilor.
+## Diagrame UML
 
-\- Asigurarea unei interfețe intuitive și accesibile.
+| Diagramă | Descriere |
+| --- | --- |
+| Use Case | Interacțiunile utilizatorului și administratorului cu sistemul |
+| Activity | Fluxul de programare a unei întâlniri |
 
+[Accesează diagramele UML](./UML)
 
+## Prototip Figma
 
-\## 👥 Utilizatorii țintă
+Prototipul prezintă panoul principal, calendarul, formularul de programare a întâlnirilor și interfața de notificări.
 
+[Accesează prototipul](./Prototip)
 
+## Tehnologii și instrumente
 
-\- Elevi și studenți.
+| Instrument | Utilizare |
+| --- | --- |
+| Figma | Proiectarea interfeței |
+| PlantUML | Modelarea diagramelor |
+| Microsoft Word | Documentația SRS |
+| Git și GitHub | Controlul versiunilor și publicarea proiectului |
+| Markdown | Documentarea repository-ului |
 
-\- Profesori.
-
-\- Angajați și manageri.
-
-\- Echipe de lucru.
-
-\- Persoane care doresc să își organizeze timpul eficient.
-
-
-
-\## ⚙️ Funcționalitățile aplicației
-
-
-
-\### Utilizator
-
-
-
-\- Autentificare în sistem.
-
-\- Programarea întâlnirilor.
-
-\- Modificarea și anularea întâlnirilor.
-
-\- Vizualizarea calendarului.
-
-\- Selectarea participanților.
-
-\- Verificarea disponibilității.
-
-\- Primirea notificărilor.
-
-\- Configurarea mementourilor.
-
-
-
-\### Administrator
-
-
-
-\- Gestionarea conturilor utilizatorilor.
-
-\- Gestionarea întâlnirilor.
-
-\- Generarea rapoartelor.
-
-\- Configurarea sistemului.
-
-
-
-\## 🧩 Modulele aplicației
-
-
-
-| Modul | Descriere |
-
-|---|---|
-
-| Autentificare | Accesul utilizatorilor în sistem |
-
-| Întâlniri | Adăugarea, modificarea și anularea întâlnirilor |
-
-| Calendar | Vizualizarea întâlnirilor programate |
-
-| Participanți | Gestionarea participanților |
-
-| Notificări | Trimiterea notificărilor și configurarea mementourilor |
-
-| Administrare | Gestionarea utilizatorilor și a sistemului |
-
-
-
-\## 📋 Cerințele sistemului (SRS)
-
-
-
-\### Cerințe funcționale
-
-
-
-\- Sistemul trebuie să permită programarea întâlnirilor.
-
-\- Sistemul trebuie să verifice disponibilitatea intervalelor orare.
-
-\- Utilizatorul trebuie să poată modifica sau anula întâlnirile.
-
-\- Sistemul trebuie să trimită notificări participanților.
-
-\- Administratorul trebuie să poată gestiona utilizatorii.
-
-
-
-\### Cerințe nefuncționale
-
-
-
-\- Interfață intuitivă și ușor de utilizat.
-
-\- Securitatea datelor personale.
-
-\- Compatibilitate multiplatformă.
-
-\- Performanță și timp redus de răspuns.
-
-\- Fiabilitatea sistemului.
-
-
-
-\## 📐 Diagrame UML
-
-
-
-Proiectul include două diagrame UML:
-
-
-
-\- \*\*Use Case Diagram\*\* – prezintă interacțiunile dintre utilizator, administrator și sistem.
-
-\- \*\*Activity Diagram\*\* – prezintă etapele procesului de programare a unei întâlniri.
-
-
-
-Diagramele sunt realizate utilizând PlantUML.
-
-
-
-\## 🎨 Prototip Figma
-
-
-
-Prototipul aplicației prezintă următoarele interfețe:
-
-
-
-\- Panou principal (Dashboard).
-
-\- Interfață de programare a întâlnirilor.
-
-\- Interfață de notificări.
-
-\- Calendar și meniu de navigare.
-
-
-
-Designul utilizează o paletă cromatică modernă, elemente interactive și o structură vizuală intuitivă.
-
-
-
-\## 🛠️ Tehnologii și instrumente utilizate
-
-
-
-| Instrument | Scop |
-
-|---|---|
-
-| Figma | Realizarea prototipului |
-
-| PlantUML | Elaborarea diagramelor UML |
-
-| Microsoft Word | Elaborarea documentației SRS |
-
-| Git | Controlul versiunilor |
-
-| GitHub | Stocarea și gestionarea proiectului |
-
-| Markdown | Elaborarea fișierului README |
-
-
-
-\## 📂 Structura repository-ului
-
-
+## Structura repository-ului
 
 ```text
-
 Planificator-Intalniri/
-
-│
-
-├── SRS/
-
-│   └── Document\_SRS.docx
-
-│
-
-├── UML/
-
-│   ├── UseCase.png
-
-│   ├── UseCase.puml
-
-│   ├── Activity.png
-
-│   └── Activity.puml
-
-│
-
 ├── Prototip/
-
-│   ├── Dashboard.png
-
-│   ├── Programare.png
-
-│   └── Notificari.png
-
-│
-
-├── Raport/
-
-│   └── Raport.docx
-
-│
-
+├── SRS/
+├── UML/
 └── README.md
-
 ```
 
+## Comenzi Git
 
-
-\## 💻 Comenzi Git
-
-
-
-Comenzile pentru inițializarea și publicarea proiectului:
-
-
+Inițializarea și publicarea proiectului:
 
 ```bash
-
 git init
-
 git add .
-
-git commit -m "Initial commit - Planificator intalniri"
-
+git commit -m "Initial commit"
 git branch -M main
-
-git remote add origin URL\_REPOSITORY
-
+git remote add origin https://github.com/razvanush/Planificator-Intalniri.git
 git push -u origin main
-
 ```
 
+Actualizarea proiectului:
 
+```bash
+git add .
+git commit -m "Actualizare proiect"
+git push
+```
 
-\## 📚 Surse utilizate
+## Resurse
 
+- [Figma](https://www.figma.com/)
+- [PlantUML](https://plantuml.com/)
+- [Documentația Git](https://git-scm.com/doc)
+- [Documentația GitHub](https://docs.github.com/)
 
+## Concluzie
 
-\- \[Figma](https://www.figma.com/)
+Documentația SRS, diagramele UML și prototipul Figma definesc structura și comportamentul aplicației înainte de implementare.
 
-\- \[PlantUML](https://plantuml.com/)
+---
 
-\- \[Git](https://git-scm.com/)
-
-\- \[GitHub](https://github.com/)
-
-\- \[Documentația GitHub](https://docs.github.com/)
-
-
-
-\## 📌 Concluzie
-
-
-
-Proiectul „Planificator întâlniri” propune o soluție digitală pentru organizarea eficientă a întâlnirilor. Elaborarea documentului SRS, a diagramelor UML și a prototipului Figma contribuie la definirea structurii și funcționalităților aplicației înainte de implementarea acesteia.
-
-
-
-\## 👨‍💻 Autor
-
-
-
-\- \*\*Elev:\*\* \[Nume și prenume]
-
-\- \*\*Instituția:\*\* Centrul de Excelență în Informatică și Tehnologii Informaționale (CEITI)
-
-\- \*\*Grupa:\*\* \[Grupa]
-
-\- \*\*Anul:\*\* 2026
-
-
-
-\---
-
-
-
-📅 Planificator întâlniri – Organizează-ți timpul inteligent.
-
-
-
+**Proiect academic | CEITI | 2026**
